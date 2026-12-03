@@ -274,7 +274,7 @@ See the [LICENSE](LICENSE) file for details.
 - **Published website:** https://thebpandey.github.io/ADL/
 - **Profiles:** [GitHub](https://github.com/thebpandey) ·
   [LinkedIn](https://www.linkedin.com/in/pandeybhaskar) ·
-  [bhaskarpandey.com](https://www.bhaskarpandey.com) ·
+  [bhaskarpandey.com](https://www.bhaskarpandey.com) · [ADL case study](https://www.bhaskarpandey.com/work/adl) ·
   [almora.tech](https://almora.tech)
 
 Contributors are credited when their contributions are approved — merged work
